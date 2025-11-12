@@ -1,0 +1,9 @@
+config\MongoConfig.class
+model\Provedor.class
+dao\IProductoDAO.class
+com\mycompany\pojosmongodb\PojosMongoDB.class
+model\Producto.class
+dao\ProductoDAO.class
+dao\EntityNotFoundException.class
+config\MongoClientProvider.class
+dao\DaoException.class
